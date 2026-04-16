@@ -5,6 +5,11 @@
 from dotenv import load_dotenv
 import os
 from fastapi import FastAPI, Depends, WebSocket
+
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
 # Load .env file with override to ensure fresh values
 load_dotenv(override=True)
 
